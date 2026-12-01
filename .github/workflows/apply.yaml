@@ -33,7 +33,7 @@ jobs:
     name: 'Apply Changes'
     runs-on: ubuntu-latest
     environment: production
-    needs:Checkov
+    needs: checkov
     defaults:
       run:
         shell: bash
