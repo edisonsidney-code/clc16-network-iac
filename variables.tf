@@ -1,6 +1,6 @@
 variable "env" {
     type = string
-    default = "prd"
+    default = "prdd"
 }
 
 variable "vpc_name" {
